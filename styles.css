@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 400;
+
+    background-color: #CAF4FF;
+    background: linear-gradient(rgba(202, 244, 255, 1) 0%, rgba(95, 128, 211, 1) 50%, rgba(202, 244, 255, 1) 100%);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+}
+
+a {
+    text-decoration: none;
+}
+
+.formular {
+    position: relative;
+    text-align: center;
+    display: block;
+
+    width: 517.7px;
+    height: 567.6px;
+
+    margin: 200px auto;
+
+    background-color: white;
+    border-radius: 10%;
+}
+
+.input-style {
+    width: 465px;
+    height: 82.2px;
+
+    background-color: #E1E1E1;
+    border: 0;
+    border-radius: 25px;
+
+    margin-bottom: 28.9px;
+
+    font-size: 28px;
+    padding-left: 20px;
+}
+
+h1 {
+    font-size: 58px;
+    padding-block: 30px;
+    color: #090000a1;
+}
+
+.Buttons-box {
+    display: inline-flex;
+    margin-bottom: 30.5px;
+}
+
+.Log {
+    display: block;
+    width: 201.5px;
+    height: 82.2px;
+
+    background-color: #749EFF;
+    color: white;
+    align-content: center;
+    font-size: 40px;
+    border-radius: 25px;
+    margin-right: 17.7px;
+}
+
+.Sign {
+    display: block;
+    width: 201.5px;
+    height: 82.2px;
+
+    background-color: #7FFF89;
+    color: white;
+    align-content: center;
+    font-size: 40px;
+    border-radius: 25px;
+}
+
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.forgot-password {
+    h2 {
+        color: #24509D;
+        font-size: 35px;
+        padding-bottom: 10px;
+    }
+
+    a {
+        color: #7AABFF;
+        font-size: 25px;
+        padding-bottom: 21px;
+    }
+}
+
+.arrow {
+    width: 107.1px;
+    height: 70px;
+
+    position: absolute;
+
+    bottom: 20px;
+    right: 350px; 
+}
